@@ -3,6 +3,9 @@
 ARTEX가 생성한 침투테스트 리포트(`.md`, 영어/한글 혼재)를 **로컬 LLM**으로 **영어 문장만 한국어로 번역**하고, 원문 내용은 하나도 빼지 않은 채 보기 좋은 리포트로 만들어 주는 웹 도구입니다.
 기존 `md2html`(단순 렌더링)을 대체합니다.
 
+- 입력 예시: [`sample/report.md`](sample/report.md), [`sample/report_full.md`](sample/report_full.md)
+- 변환(번역) 결과 예시: [`sample/result_example.md`](sample/result_example.md)
+
 ## 주요 기능
 
 - **관리자 로그인** — 아이디/비밀번호를 환경변수(`ADMIN_ID`/`ADMIN_PW`)로 설정
