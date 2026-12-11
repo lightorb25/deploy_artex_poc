@@ -85,7 +85,7 @@ docker logs -f artex-artex-1
 
 ## 2. hexstrike-ai
 
-ARTEX에 **실제 보안 도구 실행 능력**을 붙여주는 MCP 서버입니다. (위 `deploy_artex_poc` clone으로 이미 받아져 있음)
+ARTEX에 **실제 보안 도구 실행 능력**을 붙여주는 MCP 서버입니다. 이 저장소의 `hexstrike-ai/` 폴더에 들어 있습니다.
 
 ```bash
 cd hexstrike-ai
@@ -104,7 +104,7 @@ HexStrike-AI는 LLM과 보안 도구 사이를 잇는 **MCP(Model Context Protoc
 
 ## 3. md2html (ARTEX 리포트 한국어 변환기)
 
-ARTEX가 만든 점검 리포트(Markdown, 영어/한글 혼재)를 **로컬 LLM으로 영어 문장만 한국어로 번역**해, 보기 좋은 리포트로 만들어 주는 웹 도구입니다. 원문 내용(재현 단계·근거·PoC·조치 등)은 빼거나 요약하지 않습니다. (위 `deploy_artex_poc` clone으로 이미 받아져 있음)
+ARTEX가 만든 점검 리포트(Markdown, 영어/한글 혼재)를 **로컬 LLM으로 영어 문장만 한국어로 번역**해, 보기 좋은 리포트로 만들어 주는 웹 도구입니다. 원문 내용(재현 단계·근거·PoC·조치 등)은 빼거나 요약하지 않습니다. 이 저장소의 `md2html/` 폴더에 들어 있습니다. 변환 결과 예시는 [`result_example.md`](result_example.md)에서 볼 수 있습니다.
 
 **1) 기동 전에 `md2html/docker-compose.yml`에서 반드시 바꿀 값**
 
@@ -193,11 +193,11 @@ HexStrike용 스킬을 등록합니다. Name은 `hexstrike`, Description·Body�
 
 ```bash
 cd deploy_artex_poc
-git fetch origin && git reset --hard origin/main   # 저장소 이력이 정리되어 git pull 대신 이 방법으로 맞춤
-cd md2html && docker compose up -d --build         # md2html 변경 반영
+git pull
+cd md2html && docker compose up -d --build   # md2html 변경 사항 반영
 ```
 
-> `git reset --hard`는 로컬에서 고친 파일을 덮어씁니다. `md2html/docker-compose.yml`에 넣은 계정·키 값은 먼저 따로 적어 두었다가 다시 넣으세요. (설정 화면에서 저장한 값과 이력은 `md2html/data/`에 있어 유지됩니다.)
+> 웹 **설정** 화면에서 저장한 LLM 설정과 변환 이력은 `md2html/data/`에 보관되어 업데이트 후에도 유지됩니다.
 
 ---
 
