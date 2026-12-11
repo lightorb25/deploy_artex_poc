@@ -1,0 +1,7 @@
+services:
+  hexstrike:
+    image: hexstrike-kali:latest
+    pull_policy: never
+    build: .
+    ports:
+      - "8888:8888"
