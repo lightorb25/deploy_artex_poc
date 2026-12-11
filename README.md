@@ -2,6 +2,8 @@
 
 인가된(authorized) 대상에 대한 자율 AI 침투테스트 환경입니다. 총 3개 디렉토리로 구성됩니다.
 
+> 📄 md2html 변환(번역) 결과 예시: [`result_example.md`](result_example.md)
+
 | 디렉토리 | 출처 | 역할 | 포트 | 기동 방법 |
 |---|---|---|---|---|
 | `ARTEX/` | `BaaRai/ARTEX` | 자율 펜테스트 프레임워크 (메인) | `8787` | `./install.sh` |

@@ -4,7 +4,7 @@ ARTEX가 생성한 침투테스트 리포트(`.md`, 영어/한글 혼재)를 **�
 기존 `md2html`(단순 렌더링)을 대체합니다.
 
 - 입력 예시: [`sample/report.md`](sample/report.md), [`sample/report_full.md`](sample/report_full.md)
-- 변환(번역) 결과 예시: [`sample/result_example.md`](sample/result_example.md)
+- 변환(번역) 결과 예시: [`result_example.md`](../result_example.md)
 
 ## 주요 기능
 
