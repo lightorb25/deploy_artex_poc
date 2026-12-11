@@ -189,16 +189,4 @@ HexStrike용 스킬을 등록합니다. Name은 `hexstrike`, Description·Body�
 
 ---
 
-## 업데이트
-
-```bash
-cd deploy_artex_poc
-git pull
-cd md2html && docker compose up -d --build   # md2html 변경 사항 반영
-```
-
-> 웹 **설정** 화면에서 저장한 LLM 설정과 변환 이력은 `md2html/data/`에 보관되어 업데이트 후에도 유지됩니다.
-
----
-
 > ⚠️ 본 환경은 **인가된 자체 랩·관리 서버 대상 점검** 용도입니다. 허가 범위를 벗어난 대상에는 사용하지 마세요.
